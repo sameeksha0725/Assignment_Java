@@ -1,6 +1,6 @@
 package Module_1;
 
-public class MultiTable {
+public class MultiTable_3 {
     public static void main(String[] args) {
         int number = 7;
         for (int i = 1; i <= 10; i++) {
